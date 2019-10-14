@@ -1,4 +1,4 @@
-Because it's already impossible to follow and find something in the notes I collect about the topic of continues profiling, I think it might be helpful to move them into this wiki.
+*Because it's already impossible to follow the notes about the topic of (continues) profiling.*
 
 ---
 
