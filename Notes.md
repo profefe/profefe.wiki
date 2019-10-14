@@ -5,6 +5,9 @@ Because it's already impossible to follow and find something in the notes I coll
 Causal profiling in Go
 https://groups.google.com/forum/#!topic/golang-nuts/KrGnzhd3mV8
 
+"Performance Matter" a talk about `caz`, Causal Profiler
+https://www.youtube.com/watch?v=r-TLSBdHe1A
+
 4 Oct
 
 ---
