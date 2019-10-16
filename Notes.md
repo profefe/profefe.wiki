@@ -2,6 +2,18 @@
 
 ---
 
+Have a look a [`atop(1)`](https://linux.die.net/man/1/atop). 
+Interesting part:
+
+> When atop is installed, the script `atop.daily` is stored in the `/etc/atop` directory. This scripts takes care that `atop` is activated every day at midnight to write compressed binary data to the file `/var/log/atop/atop_YYYYMMDD` with an interval of 10 minutes.
+Furthermore the script removes all raw files which are older than four weeks.
+The script is activated via the cron daemon using the file `/etc/cron.d/atop` with the contents
+`0 0 * * * root /etc/atop/atop.daily`
+
+15 Oct
+
+---
+
 Causal profiling in Go
 https://groups.google.com/forum/#!topic/golang-nuts/KrGnzhd3mV8
 
