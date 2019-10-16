@@ -5,7 +5,7 @@
 Have a look a [`atop(1)`](https://linux.die.net/man/1/atop). 
 Interesting part:
 
-> When atop is installed, the script `atop.daily` is stored in the `/etc/atop` directory. This scripts takes care that `atop` is activated every day at midnight to write compressed binary data to the file `/var/log/atop/atop_YYYYMMDD` with an interval of 10 minutes.
+> When atop is installed, the script `atop.daily` is stored in the `/etc/atop` directory. This script takes care that `atop` is activated every day at midnight to write compressed binary data to the file `/var/log/atop/atop_YYYYMMDD` with an interval of 10 minutes.
 Furthermore the script removes all raw files which are older than four weeks.
 The script is activated via the cron daemon using the file `/etc/cron.d/atop` with the contents
 `0 0 * * * root /etc/atop/atop.daily`
@@ -129,7 +129,7 @@ An example of a dataset of I/O events to generate a heatmap https://github.com/s
 
 ---
 
-Google’s “Hipster Shop” provides examples of using Stackdriver, OpenCensus, etc. Use as a public demo of profefe?
+Google’s “Hipster Shop” provides examples of using Stackdriver, OpenCensus, etc. May use it as a public demo for profefe?
 https://github.com/GoogleCloudPlatform/microservices-demo
 
 15 Feb
@@ -158,7 +158,7 @@ To decode a proto file with `protoc`:
   profile.proto <adjust_server-cpu-b16-20180618-1.pb > adjust_server-cpu-b16-20180618-1.txt
 ```
 
-See https://github.com/timescale/prometheus-postgresql-adapter. A similar approach to use import profiling data to Postgres efficiently.
+See https://github.com/timescale/prometheus-postgresql-adapter — an example of an approach to effectively import telemetry data to Postgres.
 
 21 Dec
 
