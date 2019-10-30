@@ -2,6 +2,12 @@
 
 ---
 
+PingCap's TiDB implemented a way to store pprof data as a tree in SQL tables. 
+See https://github.com/pingcap/tidb/pull/13009
+
+30 Oct
+
+
 Have a look a [`atop(1)`](https://linux.die.net/man/1/atop). 
 Interesting part:
 
