@@ -2,11 +2,22 @@
 
 ---
 
+Amazon's CodeGuru Profiler https://aws.amazon.com/codeguru/faqs/
+
+> CodeGuru Profiler consists of three parts: an agent, the profiler service, and intelligent recommendations. The agent runs as an in-process thread as part of your application. It takes data from each of your service instances running the agent and sends them to the profiler service every 5 minutes, which then aggregates them. CodeGuru Profiler then publishes the profile data in interactive flame graphs that enable you to visualize the performance of your application. CodeGuru Profiler also continuously scans the profiled data and compares it against Amazon and performance engineering best practices and proactively alerts you with intelligent recommendations when performance issues are discovered.
+
+As for now, it supports Java applications only.
+
+03 Dec
+
+---
+
 PingCap's TiDB implemented a way to store pprof data as a tree in SQL tables. 
 See https://github.com/pingcap/tidb/pull/13009
 
 30 Oct
 
+---
 
 Have a look a [`atop(1)`](https://linux.die.net/man/1/atop). 
 Interesting part:
