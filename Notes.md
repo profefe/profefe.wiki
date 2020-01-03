@@ -144,6 +144,7 @@ https://twitter.com/dgryski/status/1102678660237033472
 ---
 
 (UI)
+
 Profiling data (samples) from a fleet of instances can be visualised with [heatmaps](https://en.wikipedia.org/wiki/Heat_map). See http://www.brendangregg.com/HeatMaps/utilization.html for the idea.
 
 Netflix’s Vector — system-level performance visualiser. Use it to refer to heatmaps usage
@@ -171,6 +172,7 @@ Instana — another company that provides an agent to collect application perfor
 ---
 
 *Observation*
+
 The major source of storage consumption in pprof files (pb.gz) are strings (package names, file names). When continuously profile the application, the majority of files will contain the same strings. Instead of storing raw pprof files, we could parse them and storing all strings of all profiles in a dedicated table/index. Meaning that profiles from the same build will contain only profiling data (int64s)
 
 The format of pprof proto is described in https://github.com/google/pprof
@@ -191,7 +193,7 @@ See https://github.com/timescale/prometheus-postgresql-adapter — an example of
 
 Storage requirements
 
-``
+```
 adjust_server_cpu.prof 
 < 200KB x 1h/15min ~= 18MB/d x 50 machines = 900MB/d ~= 1GB/d
 
