@@ -166,7 +166,7 @@ Liveprof a tool for automatic profiling, collecting and aggregating the data for
 
 Instana — another company that provides an agent to collect application performance data. One needs to look at their agent code https://github.com/instana/go-sensor
 
-5 Feb
+5 Feb 2019
 
 ---
 
@@ -189,7 +189,31 @@ See https://github.com/timescale/prometheus-postgresql-adapter — an example of
 
 ---
 
-*Initial architecture*
+Storage requirements
+
+``
+adjust_server_cpu.prof 
+< 200KB x 1h/15min ~= 18MB/d x 50 machines = 900MB/d ~= 1GB/d
+
+adjust_server_heap.prof
+< 1MB x 1h/15min ~= 96MB/d x 50 machines = 4800MB/d == 4GB/d
+```
+
+Ideas
+
+- Leaf-first mode
+Reverse and regroup the stack trace (callee listed at bottom, caller at top)
+Helps to identify hot spots
+
+- Flame graphs diff
+Select the “baseline” and show increase/reduction with red/blue colours (or hue changing).
+
+
+13 May
+
+---
+
+*Initial architecture from 2018*
 - agent sends pprof files to the collector
 - collector stores the file to FS and saves the metadata to Postgres
 
