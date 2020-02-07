@@ -1,4 +1,4 @@
-*Because it's already impossible to follow the notes about the topic of (continues) profiling.*
+*Because it's already impossible to follow my notes about the topic of (continues) profiling and because of the lack of a better place, I'll put the notes here.*
 
 ---
 
