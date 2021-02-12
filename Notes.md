@@ -1,5 +1,13 @@
 *Because it's already impossible to follow my notes about the topic of (continues) profiling and because of the lack of a better place, I'll put the notes here.*
 
+Continuous profiling platform — debug performance issues in your code! https://github.com/pyroscope-io/pyroscope
+
+- agent-based
+- the UI is nice
+- badger for storage (store the parsed profiling tree)
+
+12 Feb 2021
+
 ---
 
 Unity3D profiler https://docs.unity3d.com/Manual/Profiler.html
