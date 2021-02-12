@@ -1,5 +1,7 @@
 *Because it's already impossible to follow my notes about the topic of (continues) profiling and because of the lack of a better place, I'll put the notes here.*
 
+---
+
 Continuous profiling platform — debug performance issues in your code! https://github.com/pyroscope-io/pyroscope
 
 - agent-based
